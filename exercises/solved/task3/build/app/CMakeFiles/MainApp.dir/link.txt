@@ -1,0 +1,1 @@
+/usr/bin/c++  -O3 -DNDEBUG   CMakeFiles/MainApp.dir/app.cpp.o  -o MainApp  ../libBar/libBar.a ../libBaz/libBaz.a ../libFoo/libFoo.a ../libBar/libBar.a 

@@ -1,0 +1,20 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../libBar/bar.hpp
+
+/mnt/c/Users/chris/Downloads/uibk_cpp_lab-master/uibk_cpp_lab-master/exercises/task03/libBaz/baz.cpp
+baz.hpp
+/mnt/c/Users/chris/Downloads/uibk_cpp_lab-master/uibk_cpp_lab-master/exercises/task03/libBaz/baz.hpp
+iostream
+-
+bar.hpp
+/mnt/c/Users/chris/Downloads/uibk_cpp_lab-master/uibk_cpp_lab-master/exercises/task03/libBaz/bar.hpp
+
+/mnt/c/Users/chris/Downloads/uibk_cpp_lab-master/uibk_cpp_lab-master/exercises/task03/libBaz/baz.hpp
+

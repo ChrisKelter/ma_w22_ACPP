@@ -1,0 +1,2 @@
+/usr/bin/ar qc libBar.a  CMakeFiles/Bar.dir/bar.cpp.o
+/usr/bin/ranlib libBar.a

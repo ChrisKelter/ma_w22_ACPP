@@ -1,0 +1,14 @@
+/mnt/c/Users/chris/Downloads/uibk_cpp_lab-master/uibk_cpp_lab-master/exercises/task03/build/CMakeFiles/rebuild_cache.dir
+/mnt/c/Users/chris/Downloads/uibk_cpp_lab-master/uibk_cpp_lab-master/exercises/task03/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/chris/Downloads/uibk_cpp_lab-master/uibk_cpp_lab-master/exercises/task03/build/app/CMakeFiles/rebuild_cache.dir
+/mnt/c/Users/chris/Downloads/uibk_cpp_lab-master/uibk_cpp_lab-master/exercises/task03/build/app/CMakeFiles/edit_cache.dir
+/mnt/c/Users/chris/Downloads/uibk_cpp_lab-master/uibk_cpp_lab-master/exercises/task03/build/app/CMakeFiles/MainApp.dir
+/mnt/c/Users/chris/Downloads/uibk_cpp_lab-master/uibk_cpp_lab-master/exercises/task03/build/libBar/CMakeFiles/rebuild_cache.dir
+/mnt/c/Users/chris/Downloads/uibk_cpp_lab-master/uibk_cpp_lab-master/exercises/task03/build/libBar/CMakeFiles/edit_cache.dir
+/mnt/c/Users/chris/Downloads/uibk_cpp_lab-master/uibk_cpp_lab-master/exercises/task03/build/libBar/CMakeFiles/Bar.dir
+/mnt/c/Users/chris/Downloads/uibk_cpp_lab-master/uibk_cpp_lab-master/exercises/task03/build/libBaz/CMakeFiles/rebuild_cache.dir
+/mnt/c/Users/chris/Downloads/uibk_cpp_lab-master/uibk_cpp_lab-master/exercises/task03/build/libBaz/CMakeFiles/edit_cache.dir
+/mnt/c/Users/chris/Downloads/uibk_cpp_lab-master/uibk_cpp_lab-master/exercises/task03/build/libBaz/CMakeFiles/Baz.dir
+/mnt/c/Users/chris/Downloads/uibk_cpp_lab-master/uibk_cpp_lab-master/exercises/task03/build/libFoo/CMakeFiles/rebuild_cache.dir
+/mnt/c/Users/chris/Downloads/uibk_cpp_lab-master/uibk_cpp_lab-master/exercises/task03/build/libFoo/CMakeFiles/edit_cache.dir
+/mnt/c/Users/chris/Downloads/uibk_cpp_lab-master/uibk_cpp_lab-master/exercises/task03/build/libFoo/CMakeFiles/Foo.dir

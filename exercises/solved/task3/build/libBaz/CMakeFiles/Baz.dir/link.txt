@@ -1,0 +1,2 @@
+/usr/bin/ar qc libBaz.a  CMakeFiles/Baz.dir/baz.cpp.o
+/usr/bin/ranlib libBaz.a
